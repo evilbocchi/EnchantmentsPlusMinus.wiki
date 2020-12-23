@@ -29,7 +29,8 @@ Output: (lang.yml)
 ```
 packs:
   examplepack:
-    messageoftheday: Hello```
+    messageoftheday: Hello
+```
 
 `public void setLangMessage(String msg, String text)`  
 Sets the **String msg** in lang.yml as **String text**, ignoring if there already is a defined message.
