@@ -83,7 +83,7 @@ Sets the default cost value of **Enchantment enchant** as **Integer value**.
 `public void setDefaultCostPrice(Enchantment enchant, Integer enchlvl, Integer price)`  
 Sets the default cost price of enchantment level **Integer enchlvl** of **Enchantment enchant** as **Integer price**.
 
-`public void setDefaultCostMulti(Enchantment enchant, Double multi)`
+`public void setDefaultCostMulti(Enchantment enchant, Double multi)`  
 Sets the default cost multiplier of **Enchantment enchant** as **Double multi**.
 
 `public void setDefaultEnchantChance(Enchantment enchant, String chance)`  
