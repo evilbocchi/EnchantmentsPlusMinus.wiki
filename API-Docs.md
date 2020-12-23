@@ -1,8 +1,10 @@
 ### **Want to make a custom enchant, but don't know how to use the API? Here are the docs for you!**
 
+/  
+
 **public class EnchantRegisterer**
 
-`No constructors`
+**Constructor:** `No constructors`
 
 `public static Enchantment wrapEnchant(String namespace, String name, Integer maxLvl)`  
 Returns a new enchantment named **String name** with max level **Integer maxLvl**.  
@@ -11,11 +13,11 @@ Returns a new enchantment named **String name** with max level **Integer maxLvl*
 `public static boolean register(Enchantment enchant)`  
 Registers **Enchantment enchant** and returns if the registration was successful.  
 
-
-
+/  
+ 
 **public class EnchantHandler**
 
-Constructor `public EnchantHandler(JavaPlugin plugin)`  
+**Constructor:** `public EnchantHandler(JavaPlugin plugin)`  
 Note: Replace **JavaPlugin plugin** with your main class that extends JavaPlugin.
 
 `public FileConfiguration getConfig()`  
@@ -52,14 +54,57 @@ Not meant for Integer values. To get an Integer value, use Double.valueof(getVal
 Gets the object **String path** from the misc list in config.yml.  
 
 `public List<Material> getFortuneDrops()`  
-Description: Returns the list of drops applied by fortune.  
+Returns the list of drops applied by fortune.  
+
+`public void setDefaultMaxLevel(Enchantment enchant, Integer level)`  
+Sets the default max level for **Enchantment enchant** as **Integer level**.  
+
+`public void setDefaultScrapValue(Enchantment enchant, Integer value)`  
+Sets the default scrap value for **Enchantment enchant** as **Integer value**.
+
+`public void setDefaultUpgradeIcon(Enchantment enchant, Material icon)`  
+Sets the default upgrade icon for **Enchantment enchant** as **Material icon**.
+
+`public void setDefaultUpgradeIcon(Enchantment enchant, String material)`  
+Sets the default upgrade icon for **Enchantment enchant** as **String material**.
+
+`public void setDefaultUpgradeDesc(Enchantment enchant, String desc)`  
+Sets the default upgrade description for **Enchantment enchant** as **String desc**.
 
 `public void setDefaultCostType(Enchantment enchant, String type)`  
-Description: Sets the default cost type of **Enchantment enchant** as **String type**.  
+Sets the default cost type of **Enchantment enchant** as **String type**.  
 
 `public void setDefaultCostStartValue(Enchantment enchant, Integer value)`  
-Description: Sets the default cost start value of **Enchantment enchant** as **Integer value**.  
+Sets the default cost start value of **Enchantment enchant** as **Integer value**.  
 
 `public void setDefaultCostValue(Enchantment enchant, Integer value)`  
-Description: Sets the default cost value of **Enchantment enchant** as **Integer value**.
+Sets the default cost value of **Enchantment enchant** as **Integer value**.
+
+`public void setDefaultCostPrice(Enchantment enchant, Integer enchlvl, Integer price)`  
+Sets the default cost price of enchantment level **Integer enchlvl** of **Enchantment enchant** as **Integer price**.
+
+`public void setDefaultCostMulti(Enchantment enchant, Double multi)`
+Sets the default cost multiplier of **Enchantment enchant** as **Double multi**.
+
+`public void setDefaultEnchantChance(Enchantment enchant, String chance)`  
+Sets the default chance of **Enchantment enchant** as **String chance**.
+
+`public void setDefaultEnchantValue(Enchantment enchant, String toset, Object value)`  
+Sets the default **String toset** of **Enchantment enchant** as **Object value**.
+
+`public void setDefaultMiscValue(String path, Object value)`  
+Sets the default misc **String path** as **Object value**.  
+
+`public void autoFillEnchantConfig(Enchantment enchant, String desc, Integer cost)`  
+Automatically fills the default values for **Enchantment enchant**, although you still have to
+fill out the description and cost. **Integer cost** is the start value, by the way.
+
+`public void ChangeTokens(Player p, Integer amount)`  
+Changes **Player p**'s tokens by **Integer amount**. **Integer amount** can be negative.
+
+`public void SetTokens(Player p, Integer amount)`  
+Sets **Player p**'s tokens to **Integer amount**. **Integer amount** can be negative, though why would you want to do that?
+
+`public Integer GetTokens(Player p)`  
+Returns **Player p**'s token count.
 
