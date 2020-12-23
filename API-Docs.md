@@ -24,6 +24,6 @@ Description: Sets the default **String msg** in lang.yml as **String text**.
 Example:  
 `setDefaultLangMessage("messageoftheday", "Hello");`  
 Output: (lang.yml)  
-    packs:
-      examplepack:
-        messageoftheday: Hello
+```packs:
+  examplepack:
+  messageoftheday: Hello```
