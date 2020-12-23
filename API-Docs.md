@@ -9,7 +9,9 @@ Description: Returns a new enchantment named **String name** with max level **In
 Note: **Integer maxLvl** does not set the maximum level in the configuration. It sets the level cap for its safe enchantment level.  
 
 `public static boolean register(Enchantment enchant)`  
-Description: Registers **Enchantment enchant** and returns if the registration was successful.  
+_Description: Registers **Enchantment enchant** and returns if the registration was successful.  _
+
+
 
 **public class EnchantHandler**
 
