@@ -1,8 +1,8 @@
 **Welcome to the EnchantmentsPlusMinus wiki!**
 
-### Registered built-in enchants:  
+## Registered built-in enchants:  
 
-* Prison enchantments
+### Prison enchantments
 Haste: Gives a random chance to apply Haste while mining  
 Explosive: Has a chance to blow up blocks. Works with fortune!  
 Autosmelt: Has a chance to automatically smelt items. Works with fortune!  
@@ -12,7 +12,7 @@ TokenCharity: Has a chance to give everyone tokens while mining.
 MoneyBlocks: Has a chance to give money while mining. (Vault needed)  
 Charity: Has a chance to give everyone money while mining. (Vault needed)  
 
-* PVP enchantments
+### PVP enchantments
 Jagged: Increases attack damage of a weapon if its durability is low  
 Retaliate: Gives a very temporary strength boost if you get hit  
 Lifesteal: Gives you health in return for attacking someone  
