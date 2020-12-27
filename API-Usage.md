@@ -5,9 +5,9 @@ You can download it here: https://www.spigotmc.org/resources/enchantments.86901
 
 You will need:  
 Eclipse (or any java ide)  
-EPS API
-Spigot JAR
-Java Programming Experience
+Enchantments+- API  
+Spigot JAR  
+Java Programming Experience  
 
 **Creating your first enchant**  
 
