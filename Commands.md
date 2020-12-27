@@ -7,3 +7,4 @@
 * /eps changetokens [player] [amount] - Increases/decreases the amount of tokens [player] has by [amount]
 * /eps settokens [player] [amount] - Sets the amount of tokens [player] has to [amount]
 * /scrap - Destroys the current tool a player is holding in return for tokens. Can be disabled with permissions.
+* /paytokens [player] [amount] - Pays [player] [amount] tokens. Player-only command.
