@@ -123,4 +123,4 @@ Step 8: Call the class in your main class.
 	    }
     }
 
-Step 9: Enjoy your new enchant!
+Step 9: Enjoy your new enchant! Just export the project and place it in the /EnchantmentsPlusMinus/packs/ folder to register it as a pack.
