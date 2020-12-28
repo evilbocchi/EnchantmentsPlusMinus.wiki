@@ -19,10 +19,6 @@ Step 3: Create a new package with any name and create a class within it.
 
 Step 4: Extend JavaPlugin and make an onEnable method.  
 
-    package org.myname.mypackage;
-
-    import org.bukkit.plugin.java.JavaPlugin;
-
     public class Main extends JavaPlugin {
 
         @Override
@@ -33,31 +29,20 @@ Step 4: Extend JavaPlugin and make an onEnable method.
     }
 
 
-Step 5: Create another class called CustomEnchants, extend EnchantRegisterer (or create one) and add a static void to register enchants in your plugin.  
+Step 5: Create another class called CustomEnchants and add a static void to register enchants in your plugin.  
 
-    package org.myname.mypackage;
-
-    import org.bukkit.enchantments.Enchantment;
-    import org.whyisthisnecessary.eps.EnchantRegisterer;
-
-    public class CustomEnchants extends EnchantRegisterer {
-            
-            // You can also do EnchantRegisterer e = new EnchantRegisterer() if you don't want to extend
-
-	    public static final Enchantment MYFIRSTENCHANT = wrapEnchant("myfirstenchant", "MyFirstEnchant", 10);
-            //                                               wrapEnchant(Coded name, Display name, Max Level)
+    public class CustomEnchants {
+         
+	    public static final Enchantment MYFIRSTENCHANT = EnchantTools.wrapEnchant("myfirstenchant", "MyFirstEnchant", 10);
+            //                                            // EnchantTools.wrapEnchant(Coded name, Display name, Max Level)
 	
 	    public static void register() // This can be called to register enchants. You can't use an enchant if it is not registered.
 	    {
-	    	    register(MYFIRSTENCHANT);
+	    	    EnchantTools.registerEnchant(MYFIRSTENCHANT);
 	    }
     }
 
 Step 6: Register your enchants in your main class.  
-
-    package org.myname.mypackage;
-
-    import org.bukkit.plugin.java.JavaPlugin;
 
     public class Main extends JavaPlugin {
 
@@ -71,27 +56,22 @@ Step 6: Register your enchants in your main class.
 Step 7: Now for coding the enchantments! Let's say we want to be applied to swords. It will give a player x tokens every time they hit something.  
 Step 7.1: Create a new class and make it happen.
 
-    package org.myname.mypackage;
+    public class EnchantProcessor implements Listener {
 
-    import org.bukkit.Bukkit;
-    import org.bukkit.entity.Player;
-    import org.bukkit.event.EventHandler;
-    import org.bukkit.event.Listener;
-    import org.bukkit.event.entity.EntityDamageByEntityEvent;
-    import org.bukkit.inventory.ItemStack;
-    import org.bukkit.inventory.meta.ItemMeta;
-    import org.whyisthisnecessary.eps.EnchantHandler;
+        private Main plugin;
 
-    public class EnchantProcessor extends EnchantHandler implements Listener {
+	public EnchantProcessor(Main plugin) {
+                this.plugin = plugin;
 
-	public EnchantProcessor(PackMain plugin) {
-		super(plugin);
-                autoFillEnchantConfig(CustomEnchants.MYFIRSTENCHANT, "Gives you tokens every time you hit something!", 150); 
+                ConfigUtil.autoFillEnchantConfig(CustomEnchants.MYFIRSTENCHANT, "Gives you tokens every time you hit something!", 150); 
                 // Automatically fills the max level, upgrade icon, upgrade description, cost values and scrap values for you.
                 // Without adding this, you will receive NullPointerException when trying to open the enchant GUI.
-		setDefaultEnchantValue(CustomEnchants.MYFIRSTENCHANT, "tokensgiven", "%lvl%"); 
-                // Sets the default "tokensgiven" in the config as "%lvl%".
-		Bukkit.getPluginManager().registerEvents(this, plugin); // Register events in your class.
+
+		ConfigUtil.setDefaultEnchantKey(CustomEnchants.MYFIRSTENCHANT, "tokensgiven", "%lvl%"); 
+                // Sets the default key "tokensgiven" in the config as "%lvl%".
+
+		Bukkit.getPluginManager().registerEvents(this, plugin); 
+                // Register events in your class.
 	}
 
 	@EventHandler
@@ -100,18 +80,15 @@ Step 7.1: Create a new class and make it happen.
             if (e.getDamager() instanceof Player)
             {
                 Player p = (Player) e.getDamager();
-                double tokensgiven = getValue(CustomEnchants.MYFIRSTENCHANT, piece.getEnchantmentLevel(CustomEnchants.MYFIRSTENCHANT), "tokensgiven");
-                // Gets the value of "tokensgiven" from the config. getValue(Enchant enchant, Integer enchlvl, String valuename);
-                ChangeTokens(p, (int) tokensgiven);
+                int tokensgiven = ConfigUtil.getEnchantKeyInt(CustomEnchants.MYFIRSTENCHANT, piece.getEnchantmentLevel(CustomEnchants.MYFIRSTENCHANT), "tokensgiven");
+                // Gets the int value of "tokensgiven" from the config. ConfigUtil.getEnchantKeyInt(Enchant enchant, Integer enchlvl, String valuename);
+                
+                TokenUtil.changeTokens(p, tokensgiven);
                 // Changes the player's tokens by tokensgiven.
             }
         }
 
 Step 8: Call the class in your main class.  
-
-    package org.myname.mypackage;
-
-    import org.bukkit.plugin.java.JavaPlugin;
 
     public class Main extends JavaPlugin {
 
