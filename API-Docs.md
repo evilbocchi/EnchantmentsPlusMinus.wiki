@@ -55,3 +55,66 @@
 
 </tbody>
 </table>
+
+### **ConfigUtil**
+
+<table>
+<thead>
+<tr>
+<th class="colFirst" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="altColor">
+<th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps</div></th>
+<td class="colLast">
+<div class="block">The root package of the EPS API.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static FileConfiguration getConfig()</div></th>
+<td class="colLast">
+<div class="block">Returns the EPS FileConfiguration of config.yml.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static Double getEnchantKeyDouble(Enchantment enchant, Integer enchlvl, String enchkey)</div></th>
+<td class="colLast">
+<div class="block">Gets enchant key "enchkey" from the config file. Automatically fills %lvl% parameter with enchlvl.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static Integer getEnchantKeyInt(Enchantment enchant, Integer enchlvl, String enchkey)</div></th>
+<td class="colLast">
+<div class="block">Refer to getEnchantKeyDouble().</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static Object getEnchantKey(Enchantment enchant, String enchkey)</div></th>
+<td class="colLast">
+<div class="block">Gets enchant key "enchkey". Can be casted.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static String getEnchantKeyString(Enchantment enchant, String enchkey)</div></th>
+<td class="colLast">
+<div class="block">Refer to getEnchantKey(). Does not need casting.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static Boolean getEnchantKeyBoolean(Enchantment enchant, String enchkey)</div></th>
+<td class="colLast">
+<div class="block">Refer to getEnchantKey(). Does not need casting.</div>
+</td>
+</tr>
+
+</tbody>
+</table>
