@@ -2,11 +2,6 @@
 
 ### **Packages**
 
-org.whyisthisnecessary.eps.command - Classes meant for commands in EPS. Should not be touched.  
-org.whyisthisnecessary.eps.dependencies - Classes related to dependencies for EPS. Meant for easy access to Vault and PlaceholderAPI.  
-org.whyisthisnecessary.eps.util - Classes meant for easy usage for the API.  
-oorg.whyisthisnecessary.eps.visual - Classes related to visual tasks like GUI handling and enchantment lore writing. Should not be touched.  
-
 <table>
 <thead>
 <tr>
@@ -15,17 +10,55 @@ oorg.whyisthisnecessary.eps.visual - Classes related to visual tasks like GUI ha
 </tr>
 </thead>
 <tbody>
-<tr class="altColor" id="i0">
+
+<tr class="altColor">
 <th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps</div></th>
 <td class="colLast">
 <div class="block">The root package of the EPS API.</div>
 </td>
 </tr>
-<tr class="rowColor" id="i1">
+
+<tr class="rowColor">
 <th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps.api</div></th>
 <td class="colLast">
 <div class="block">Classes relevant to the API.</div>
 </td>
 </tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps.api</div></th>
+<td class="colLast">
+<div class="block">Classes relevant to the API.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps.command</div></th>
+<td class="colLast">
+<div class="block">Classes meant for commands in EPS. Should not be touched.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps.dependencies</div></th>
+<td class="colLast">
+<div class="block">Classes related to dependencies for EPS. Meant for easy access to Vault and PlaceholderAPI.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps.util</div></th>
+<td class="colLast">
+<div class="block">Classes meant for easy usage for the API.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps.visual</div></th>
+<td class="colLast">
+<div class="block">Classes related to visual tasks like GUI handling and enchantment lore writing. Should not be touched.</div>
+</td>
+</tr>
+
 </tbody>
 </table>
