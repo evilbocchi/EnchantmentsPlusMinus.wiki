@@ -1,1 +1,1 @@
-API Docs
+Found a bug? Report it at https://github.com/dsdd/EnchantmentsPlusMinus/issues.
