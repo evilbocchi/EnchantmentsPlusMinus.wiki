@@ -26,13 +26,6 @@
 </tr>
 
 <tr class="rowColor">
-<th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps.api</div></th>
-<td class="colLast">
-<div class="block">Classes relevant to the API.</div>
-</td>
-</tr>
-
-<tr class="rowColor">
 <th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps.command</div></th>
 <td class="colLast">
 <div class="block">Classes meant for commands in EPS. Should not be touched.</div>
