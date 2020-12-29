@@ -116,5 +116,19 @@
 </td>
 </tr>
 
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static Object getMiscKey(String misckey)</div></th>
+<td class="colLast">
+<div class="block">Gets misc key from EPS config file.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void autoFillEnchantConfig(Enchantment enchant, String desc, Integer cost)</div></th>
+<td class="colLast">
+<div class="block">Automatically fills out max level, cost, scrap value and upgrade icon so you don't have to write as much lines.</div>
+</td>
+</tr>
+
 </tbody>
 </table>
