@@ -130,5 +130,89 @@
 </td>
 </tr>
 
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultCostType(Enchantment enchant, String type)</div></th>
+<td class="colLast">
+<div class="block">Sets the cost type of the specified enchant to the specified type if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultCostStartValue(Enchantment enchant, Integer value)</div></th>
+<td class="colLast">
+<div class="block">Sets the cost start value of the sepcified enchant to the specified value if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultCostValue(Enchantment enchant, Integer value)</div></th>
+<td class="colLast">
+<div class="block">Sets the cost value of the specified enchant to the specified value if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultCostPrice(Enchantment enchant, Integer enchlvl, Integer price)</div></th>
+<td class="colLast">
+<div class="block">Sets the cost price of the specified enchant level of the specified enchant if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultCostMulti(Enchantment enchant, Double multi)</div></th>
+<td class="colLast">
+<div class="block">Sets the cost multiplier of the specified enchant to the specified multiplier if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultMaxLevel(Enchantment enchant, Integer level)</div></th>
+<td class="colLast">
+<div class="block">Sets the max level of the specified enchant to the specified level if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultScrapValue(Enchantment enchant, Integer value)</div></th>
+<td class="colLast">
+<div class="block">Sets the scrap value of the specified enchant to the specified value if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultUpgradeIcon(Enchantment enchant, Material icon)</div></th>
+<td class="colLast">
+<div class="block">Sets the upgrade icon of the specified enchant to the specified material if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultUpgradeIcon(Enchantment enchant, String material)</div></th>
+<td class="colLast">
+<div class="block">Sets the upgrade icon of the specified enchant to the specified material if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultUpgradeDesc(Enchantment enchant, String desc)</div></th>
+<td class="colLast">
+<div class="block">Sets the upgrade description of the specified enchant to the specified string if it isn't filled out.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultEnchantKey(Enchantment enchant, String enchantkey, Object value)</div></th>
+<td class="colLast">
+<div class="block">Sets the specified enchant key of the specified enchant to the specified value.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static void setDefaultMiscKey(String misckey, Object value)</div></th>
+<td class="colLast">
+<div class="block">Sets the specified miscellaneous key to the specified value.</div>
+</td>
+</tr>
+
 </tbody>
 </table>
