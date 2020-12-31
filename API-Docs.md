@@ -56,6 +56,34 @@
 </tbody>
 </table>
 
+### **EnchantTools**
+
+<table>
+<thead>
+<tr>
+<th class="colFirst" scope="col">Method</th>
+<th class="colLast" scope="col">Description</th>
+</tr>
+</thead>
+<tbody>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static Enchantment wrapEnchant(String namespace, String name, Integer maxLvl)</div></th>
+<td class="colLast">
+<div class="block">Returns a wrapped enchantment with the specified namespace, name and max level.</div>
+</td>
+</tr>
+
+<tr class="rowColor">
+<th class="colFirst" scope="row"><div>public static boolean registerEnchant(Enchantment enchant)</div></th>
+<td class="colLast">
+<div class="block">Registers the specified enchant and returns if it was successful or not.</div>
+</td>
+</tr>
+
+</tbody>
+</table>
+
 ### **ConfigUtil**
 
 <table>
