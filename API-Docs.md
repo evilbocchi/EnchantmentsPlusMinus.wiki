@@ -67,13 +67,6 @@
 </thead>
 <tbody>
 
-<tr class="altColor">
-<th class="colFirst" scope="row"><div>org.whyisthisnecessary.eps</div></th>
-<td class="colLast">
-<div class="block">The root package of the EPS API.</div>
-</td>
-</tr>
-
 <tr class="rowColor">
 <th class="colFirst" scope="row"><div>public static FileConfiguration getConfig()</div></th>
 <td class="colLast">
