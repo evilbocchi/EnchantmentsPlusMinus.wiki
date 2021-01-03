@@ -33,12 +33,11 @@ Step 5: Create another class called CustomEnchants and add a static void to regi
 
     public class CustomEnchants {
          
-	    public static final Enchantment MYFIRSTENCHANT = EnchantTools.wrapEnchant("myfirstenchant", "MyFirstEnchant", 10);
-            //                                            // EnchantTools.wrapEnchant(Coded name, Display name, Max Level)
+	    public static final Enchantment MYFIRSTENCHANT = CustomEnchant.newEnchant("myfirstenchant", "MyFirstEnchant"); // Your new enchant name
 	
 	    public static void register() // This can be called to register enchants. You can't use an enchant if it is not registered.
 	    {
-	    	    EnchantTools.registerEnchant(MYFIRSTENCHANT);
+	    	    CustomEnchant.registerEnchant(MYFIRSTENCHANT);
 	    }
     }
 
