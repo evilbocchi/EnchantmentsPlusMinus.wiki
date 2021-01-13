@@ -22,7 +22,7 @@ Momentum: Gives you a speed boost when attacking someone
 Poisonous: Poisons anyone who touches you!  
 Volcanic: Hot! Sets anyone who touches you on fire.  
 Saturated: Gives you saturation when hit!  
-Insatiable: Deals more damage the less health you have. 
+Insatiable: Deals more damage the less health you have.  
 Beheading: Has a higher chance to give the head of a mob or player.  
 Stiffen: Will give resistance if you have low health!  
 Last Resort: Your attacks will deal 3x damage if you have very low health!  
