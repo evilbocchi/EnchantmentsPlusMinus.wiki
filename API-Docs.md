@@ -68,7 +68,7 @@
 <tbody>
 
 <tr class="rowColor">
-<th class="colFirst" scope="row"><div>public static Enchantment wrapEnchant(String namespace, String name, Integer maxLvl)</div></th>
+<th class="colFirst" scope="row"><div>public static Enchantment newEnchant(String namespace, String name, Integer maxLvl)</div></th>
 <td class="colLast">
 <div class="block">Returns a wrapped enchantment with the specified namespace, name and max level.</div>
 </td>
@@ -103,30 +103,30 @@
 </tr>
 
 <tr class="rowColor">
-<th class="colFirst" scope="row"><div>public static Double getEnchantKeyDouble(Enchantment enchant, Integer enchlvl, String enchkey)</div></th>
+<th class="colFirst" scope="row"><div>public static Double getAutofilledDouble(Enchantment enchant, Integer enchlvl, String path)</div></th>
 <td class="colLast">
-<div class="block">Gets enchant key "enchkey" from the config file. Automatically fills %lvl% parameter with enchlvl.</div>
+<div class="block">Returns the value of the specified path of the specified enchant's file. Automatically fills %lvl% so you don't have to mess with script engines.</div>
 </td>
 </tr>
 
 <tr class="rowColor">
-<th class="colFirst" scope="row"><div>public static Integer getEnchantKeyInt(Enchantment enchant, Integer enchlvl, String enchkey)</div></th>
+<th class="colFirst" scope="row"><div>public static Integer getAutofilledInt(Enchantment enchant, Integer enchlvl, String path)</div></th>
 <td class="colLast">
-<div class="block">Refer to getEnchantKeyDouble().</div>
+<div class="block">Returns the value of the specified path of the specified enchant's file. Automatically fills %lvl% so you don't have to mess with script engines.</div>
 </td>
 </tr>
 
 <tr class="rowColor">
-<th class="colFirst" scope="row"><div>public static Object getEnchantKey(Enchantment enchant, String enchkey)</div></th>
+<th class="colFirst" scope="row"><div>public static Object get(Enchantment enchant, String path)</div></th>
 <td class="colLast">
-<div class="block">Gets enchant key "enchkey". Can be casted.</div>
+<div class="block">Returns the value of the specified path of the specified enchant's file. Can be casted, but gives an unchecked warning.</div>
 </td>
 </tr>
 
 <tr class="rowColor">
-<th class="colFirst" scope="row"><div>public static String getEnchantKeyString(Enchantment enchant, String enchkey)</div></th>
+<th class="colFirst" scope="row"><div>public static Boolean getBoolean(Enchantment enchant, String path)</div></th>
 <td class="colLast">
-<div class="block">Refer to getEnchantKey(). Does not need casting.</div>
+<div class="block">Returns the value of the specified path of the specified enchant's file.</div>
 </td>
 </tr>
 
@@ -138,9 +138,9 @@
 </tr>
 
 <tr class="rowColor">
-<th class="colFirst" scope="row"><div>public static Object getMiscKey(String misckey)</div></th>
+<th class="colFirst" scope="row"><div>public static Object getMiscKey(String path)</div></th>
 <td class="colLast">
-<div class="block">Gets misc key from EPS config file.</div>
+<div class="block">Gets value from path from EPS config file. (remember to not put the "misc.[stuff]" part)</div>
 </td>
 </tr>
 
@@ -222,16 +222,16 @@
 </tr>
 
 <tr class="rowColor">
-<th class="colFirst" scope="row"><div>public static void setDefaultEnchantKey(Enchantment enchant, String enchantkey, Object value)</div></th>
+<th class="colFirst" scope="row"><div>public static void setDefault(Enchantment enchant, String path, Object value)</div></th>
 <td class="colLast">
-<div class="block">Sets the specified enchant key of the specified enchant to the specified value.</div>
+<div class="block">Sets the specified enchant path of the specified enchant to the specified value.</div>
 </td>
 </tr>
 
 <tr class="rowColor">
-<th class="colFirst" scope="row"><div>public static void setDefaultMiscKey(String misckey, Object value)</div></th>
+<th class="colFirst" scope="row"><div>public static void setDefaultMiscKey(String path, Object value)</div></th>
 <td class="colLast">
-<div class="block">Sets the specified miscellaneous key to the specified value.</div>
+<div class="block">Sets the specified path in misc to the specified value.</div>
 </td>
 </tr>
 
