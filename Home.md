@@ -13,6 +13,7 @@ TokenBlocks: Has a chance to give tokens while mining.
 TokenCharity: Has a chance to give everyone tokens while mining.  
 MoneyBlocks: Has a chance to give money while mining. (Vault needed)  
 Charity: Has a chance to give everyone money while mining. (Vault needed)  
+Vein Miner: Destroy all ores of the same type nearby!  
 
 ### PVP enchantments
 Jagged: Increases attack damage of a weapon if its durability is low  
@@ -26,9 +27,11 @@ Insatiable: Deals more damage the less health you have.
 Beheading: Has a higher chance to give the head of a mob or player.  
 Stiffen: Will give resistance if you have low health!  
 Last Resort: Your attacks will deal 3x damage if you have very low health!  
+Powerhouse: Charge up and right-click to gain a strength boost!
 
 ### Bow enchantments  
 Enderbow: Allows you to teleport easily with bows! (Must Shift while shooting until teleported)  
 Machinery: Send down a barrage of arrows on your opponents! (Only activates every few shots, can be configured)  
 Energized: Shoot yourself to gain a temporary speed and regeneration buff!  
 Shockwave: Damages all entities near the place you shot your arrow on!  
+Fireworks: Shoot exploding arrows!  
