@@ -13,7 +13,7 @@ Java Programming Experience
 
 Step 1: Create a new Java Project.  
 
-Step 2: In your Build Path, go to Add External JARs and choose the EPS Jar and a Spigot JAR (must be 1.13+)  
+Step 2: In your Build Path, go to Add External JARs and choose the EPS Jar and a Spigot JAR (must be 1.12+)  
 
 Step 3: Create a new package with any name and create a class within it.  
 
@@ -58,16 +58,27 @@ Step 7.1: Create a new class and make it happen.
     public class EnchantProcessor implements Listener {
 
         private Main plugin;
+        private EPSConfiguration config = null;
 
 	public EnchantProcessor(Main plugin) {
                 this.plugin = plugin;
+                File file = new File(EPS.getEnchantsFolder(), "myfirstenchant.yml");
+                if (!file.exists())
+                    file.createNewFile();
 
-                ConfigUtil.autoFillEnchantConfig(CustomEnchants.MYFIRSTENCHANT, "Gives you tokens every time you hit something!", 150); 
+                config = EPSConfiguration.loadConfiguration(file);
+                // Load the configuration in, and start the action!
+ 
+                config.autoFillEnchantConfig("Gives you tokens every time you hit something!", 150); 
                 // Automatically fills the max level, upgrade icon, upgrade description, cost values and scrap values for you.
                 // Without adding this, you will receive NullPointerException when trying to open the enchant GUI.
 
-		ConfigUtil.setDefaultEnchantKey(CustomEnchants.MYFIRSTENCHANT, "tokensgiven", "%lvl%"); 
+                if (!config.isSet("tokensgiven"))
+		config.set("tokensgiven", "%lvl%"); 
                 // Sets the default key "tokensgiven" in the config as "%lvl%".
+                
+                config.save(file);
+                // Save your changes
 
 		Bukkit.getPluginManager().registerEvents(this, plugin); 
                 // Register events in your class.
@@ -79,10 +90,11 @@ Step 7.1: Create a new class and make it happen.
             if (e.getDamager() instanceof Player)
             {
                 Player p = (Player) e.getDamager();
-                int tokensgiven = ConfigUtil.getEnchantKeyInt(CustomEnchants.MYFIRSTENCHANT, piece.getEnchantmentLevel(CustomEnchants.MYFIRSTENCHANT), "tokensgiven");
-                // Gets the int value of "tokensgiven" from the config. ConfigUtil.getEnchantKeyInt(Enchant enchant, Integer enchlvl, String valuename);
+                ItemMeta meta = p.getInventory().getItemInMainHand().getItemMeta();
+                int tokensgiven = config.getAutofilledInt(meta.getEnchantLevel(CustomEnchants.MYFIRSTENCHANT), "tokensgiven");
+                // Gets the int value of "tokensgiven" from the config by changing %lvl% to the level.
                 
-                TokenUtil.changeTokens(p, tokensgiven);
+                EPS.getEconomy().changeBalance(p, tokensgiven);
                 // Changes the player's tokens by tokensgiven.
             }
         }
