@@ -30,7 +30,8 @@ Stiffen: Will give resistance if you have low health!
 Last Resort: Your attacks will deal 3x damage if you have very low health!  
 Powerhouse: Charge up and right-click to gain a strength boost!  
 Melting: Burns your opponent and slows them down!  
-Overhealed: Gives you extra hearts!
+Overhealed: Gives you extra hearts!  
+Evade: Completely dodge attacks every few hits!  
 
 ### Bow enchantments  
 Enderbow: Allows you to teleport easily with bows! (Must Shift while shooting until teleported)  
@@ -39,3 +40,6 @@ Energized: Shoot yourself to gain a temporary speed and regeneration buff!
 Shockwave: Damages all entities near the place you shot your arrow on!  
 Fireworks: Shoot exploding arrows!  
 Flammable: Sets the ground on fire!  
+
+### Global enchantments
+Fly: Equip your tool to fly!  
