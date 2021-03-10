@@ -43,3 +43,6 @@ Flammable: Sets the ground on fire!
 
 ### Global enchantments
 Fly: Equip your tool to fly!  
+Repair: Automatically repairs your tool while moving!  
+Soulbound: Keep your item on death!  
+Experience: Multiplies the amount of experience you get!  
