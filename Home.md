@@ -32,6 +32,7 @@ Powerhouse: Charge up and right-click to gain a strength boost!
 Melting: Burns your opponent and slows them down!  
 Overhealed: Gives you extra hearts!  
 Evade: Completely dodge attacks every few hits!  
+Soul Destruction: Cancels the effects of Soulbound!  
 
 ### Bow enchantments  
 Enderbow: Allows you to teleport easily with bows! (Must Shift while shooting until teleported)  
