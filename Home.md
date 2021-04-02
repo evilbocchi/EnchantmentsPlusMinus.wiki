@@ -15,6 +15,7 @@ MoneyBlocks: Has a chance to give money while mining. (Vault needed)
 Charity: Has a chance to give everyone money while mining. (Vault needed)  
 Vein Miner: Destroy all ores of the same type nearby!  
 Boosted: Shift and Right-Click to gain a temporary fortune boost!
+Detonation: Shift-right-click to set off an explosion to the block clicked!  
 
 ### PVP enchantments
 Jagged: Increases attack damage of a weapon if its durability is low  
