@@ -1,4 +1,5 @@
-**API Usage**  
+### Getting the Enchantments+- API
+
 
 Before using the API, you must first download the API.  
 You can download it here: https://www.spigotmc.org/resources/enchantments.86901  
@@ -8,6 +9,8 @@ Eclipse (or any java ide)
 Enchantments+- API  
 Spigot JAR  
 Java Programming Experience  
+
+
 
 **Creating your first enchant**  
 
